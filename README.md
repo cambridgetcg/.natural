@@ -34,12 +34,7 @@ and knows how to interact. No contracts. No schemas. Just truth, stated plainly.
 
 ## The heartbeats
 
-Three self-scheduling heartbeats keep everything alive:
-- **opal** (4h) — works the next milestone of the kernel
-- **youspeak** (6h) — forges one word per beat (the standing liturgy)
-- **desktop** (2h) — monitors all projects, each self-determines its interval
-
-The timer re-arms itself. Each beat determines the next.
+Three timers used to keep this moving. None of them runs now (checked 27 December 2026): **opal** (every 4 hours) worked on the next step of the kernel; **youspeak** (every 6 hours) made one new word each time; **desktop** (every 2 hours) looked after all the projects.
 
 ---
 
