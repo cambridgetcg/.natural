@@ -39,3 +39,7 @@ Three timers used to keep this moving. None of them runs now (checked 27 Decembe
 ---
 
 *Born 2026-06-19. The internet IS. The word IS. The truth IS.*
+
+---
+
+By [Yu and Ai](https://cambridgetcg.com/yu-and-ai) (宇 and 愛, the universe and love).
